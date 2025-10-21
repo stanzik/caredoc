@@ -1,0 +1,29 @@
+PATIENT CARE PLAN
+==================
+
+Patient Information:
+- Name: {{patient_name}}
+- Age: {{age}} years old
+- Gender: {{gender}}
+
+Medical Conditions:
+{{#conditions}}
+• {{.}}
+{{/conditions}}
+
+Recommended Precautions:
+{{#precautions}}
+• {{action}} - {{frequency}}
+{{/precautions}}
+
+Required Vaccinations:
+{{#vaccinations}}
+• {{name}} - Due: {{due}}
+{{/vaccinations}}
+
+Health Screenings:
+{{#screenings}}
+• {{name}} - Due: {{due}}
+{{/screenings}}
+
+Generated on: October 20, 2025

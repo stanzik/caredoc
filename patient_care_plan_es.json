@@ -1,0 +1,26 @@
+{
+  "patient_name": "José Eduardo181 Gómez206",
+  "age": 36,
+  "gender": "Hombre",
+  "conditions": [
+    "Ninguno"
+  ],
+  "precautions": [
+    {
+      "action": "Mantener una dieta sana",
+      "frequency": "Diario"
+    }
+  ],
+  "vaccinations": [
+    {
+      "name": "Vacuna antigripal",
+      "due": "Anual"
+    }
+  ],
+  "screenings": [
+    {
+      "name": "Control de la tensión arterial",
+      "due": "Anual"
+    }
+  ]
+}

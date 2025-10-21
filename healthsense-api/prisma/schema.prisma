@@ -1,0 +1,36 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite" // change to "postgresql" when you switch DBs
+  url      = env("DATABASE_URL")
+}
+
+model Patient {
+  // IDs from your CSV are usually strings; we’ll store them as-is
+  id           String   @id
+  name         String
+  dob          DateTime?
+  age          Int?
+  sex          String?
+
+  // Vitals / labs (nullable)
+  sbp          Int?
+  dbp          Int?
+  a1c          Float?
+  ldl          Int?
+  bmi          Float?
+  egfr         Float?
+
+  smoking      String?
+  diagnoses    String?
+  meds         String?
+  lastVisit    DateTime?
+
+  // Optional cached denormalizations (keep frontend shape stable)
+  summary      String?  @default("")
+  riskScore    Int?     @default(0)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}

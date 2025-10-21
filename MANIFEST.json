@@ -1,0 +1,86 @@
+[
+  {
+    "path": "rag_meta.json",
+    "size_bytes": 2000
+  },
+  {
+    "path": "prevention_high_risk_patients.csv",
+    "size_bytes": 128881
+  },
+  {
+    "path": "HealthSense_Sample_Report.pdf",
+    "size_bytes": 33747
+  },
+  {
+    "path": "rag_recommendations.csv",
+    "size_bytes": 333756
+  },
+  {
+    "path": "healthsense_cli.py",
+    "size_bytes": 2681
+  },
+  {
+    "path": "rag_index.faiss",
+    "size_bytes": 9261
+  },
+  {
+    "path": "rag_evidence.jsonl",
+    "size_bytes": 1620664
+  },
+  {
+    "path": "healthsense_agent_outputs.jsonl",
+    "size_bytes": 795109
+  },
+  {
+    "path": "HealthSense_Cohort_Overview.pdf",
+    "size_bytes": 30794
+  },
+  {
+    "path": "actions_by_priority.csv",
+    "size_bytes": 29
+  },
+  {
+    "path": "prevention_opportunities.csv",
+    "size_bytes": 124154
+  },
+  {
+    "path": "healthsense_next_best_actions.csv",
+    "size_bytes": 167489
+  },
+  {
+    "path": "patients.csv",
+    "size_bytes": 332570
+  },
+  {
+    "path": "care_gaps_top10.csv",
+    "size_bytes": 46
+  },
+  {
+    "path": "top_actions.csv",
+    "size_bytes": 54
+  },
+  {
+    "path": "rag_corpus/smoking_cessation.md",
+    "size_bytes": 201
+  },
+  {
+    "path": "rag_corpus/cancer_screening_(age-based).md",
+    "size_bytes": 235
+  },
+  {
+    "path": "rag_corpus/hypertension_follow-up.md",
+    "size_bytes": 252
+  },
+  {
+    "path": "rag_corpus/lipids_and_statins_(adults).md",
+    "size_bytes": 282
+  },
+  {
+    "path": "rag_corpus/diabetes:_a1c_monitoring.md",
+    "size_bytes": 232
+  },
+  {
+    "path": "rag_corpus/adult_immunizations.md",
+    "size_bytes": 189
+  }
+]
